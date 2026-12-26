@@ -83,6 +83,11 @@ class Aman:
 
 ## 🚀 Featured builds
 
+<p align="center">
+  <a href="https://github.com/bhattaman0001/stock-research"><img src="https://raw.githubusercontent.com/bhattaman0001/stock-research/main/docs/images/share-card.png" width="85%" alt="Stock Research: a share's verdict, scorecard and worth ruler" /></a>
+  <br><sub>📈 <b>Stock Research</b>: invest or not, for how long, and how much</sub>
+</p>
+
 | Project | What it does |
 |---|---|
 | 📈 **[Stock Research](https://github.com/bhattaman0001/stock-research)** | Local-first research for Indian shares, funds, ETFs, REITs, bonds & schemes: invest or not, how long, how much. Python computes every number, a local LLM only explains |
