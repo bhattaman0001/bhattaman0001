@@ -143,10 +143,6 @@ class Aman:
   <img src="https://streak-stats.demolab.com?user=bhattaman0001&theme=tokyonight&hide_border=true&background=0d1117" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my contributions" />
-</p>
-
 ---
 
 <p align="center">
