@@ -125,13 +125,13 @@ class Aman:
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/master/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/cards/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/master/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="32%" />
-  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/master/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" />
-  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/master/profile-summary-card-output/tokyonight/3-stats.svg" width="32%" />
+  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/cards/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="32%" />
+  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/cards/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" />
+  <img src="https://raw.githubusercontent.com/bhattaman0001/bhattaman0001/cards/profile-summary-card-output/tokyonight/3-stats.svg" width="32%" />
 </p>
 
 <p align="center">
